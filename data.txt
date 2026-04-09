@@ -1,0 +1,80 @@
+METU-IE SUMMER PRACTICE KNOWLEDGE BASE (DATA.TXT)
+1. PROJECT 1 (IE 304) ADMINISTRATIVE DETAILS
+Objective: Create an intelligent chatbot application as a virtual consultant for METU IE Summer Practices.
+
+Deadline: April 12, 2026 (Sunday), 11:59 pm.
+
+Deliverables: A. Project Documentation (PDF), B. AI Interaction Logs (Public URL), C. Live Chatbot (Public URL - Streamlit/Vercel/Cloud), D. Source Code.
+
+Evaluation Criteria: Technical Deployment, Contextual Integrity (grounded in official data), and Out-of-Scope Query handling.
+
+2. GENERAL INTERNSHIP POLICIES
+Attendance: All summer internships must be conducted by physically attending the workplace.
+
+Minimum Duration: Both IE 300 and IE 400 require a minimum of 20 workdays in separate organizations.
+
+Erasmus Mobility: Minimum 3 months, maximum 12 months in Europe. A 3-month Erasmus internship counts as only one of IE 300 or IE 400.
+
+Public Institutions: Applications must be done through the centralized "Kamu Kurumları" system.
+
+Voluntary Internships: METU provides SGK for up to 1 month for students who have completed their 2nd year. Foreign students are NOT allowed to do voluntary internships in Turkey due to work permit requirements.
+
+3. IE 300 SUMMER PRACTICE SPECIFICS
+Prerequisites: Must complete IE 102, IE 251, IE 265, IE 241, OHS 101 AND at least one of {IE 266, IE 252} with a grade of at least DD.
+
+Probation Rule: Students on probation in the Fall semester cannot take the IE 300 course even if the internship was successful.
+
+Report Focus: Understanding industry and professional life through guided observations.
+
+Report Sections: 1. Introductory Features, 2. Macro Aspects, 3. MIS, 4. Production System Overview, 5. PPC, 6. Quality Planning, 7. Professional Observation, 8. Decision Problem, 9. Conclusion.
+
+4. IE 400 SUMMER PRACTICE SPECIFICS
+Prerequisites: Must complete IE 300, IE 252, IE 323, IE 333 AND any two from {IE 304, IE 324, IE 372, IE 368} with a grade of at least DD.
+
+Project Based Option: Allowed for IE 400; must be at least 6 weeks (30 workdays) and requires a 2-page proposal approved by the committee before starting.
+
+Manufacturing vs Service: Separate manuals exist for Manufacturing and Service sectors. Service sector students must use analogies (e.g., budget allocation instead of production plan).
+
+5. SGK INSURANCE PROCEDURES (OCW SYSTEM)
+Application Platform: METU OpenCourseWare (OCW) - "IE300/400 Summer Internship" course.
+
+When to Apply: Ideally 2-3 weeks before the start date. A safety margin of 1 whole week (Mon-Fri) is required.
+
+Too Early/Late: Do not apply 2 months early (Rektörlük won't process) or 5 days late (causes delays).
+
+Retrieving the Document: Access via e-devlet ("4A İşe Giriş Çıkış Bildirgesi") 2-3 workdays before starting.
+
+Emergency Applications: If no Mondays are left before the start, email the "SGK basvurusu" excel to ie-staj@metu.edu.tr.
+
+6. REQUIRED FORMS AND DOCUMENTATION
+Before Internship: SP Application Letter (signed), SP Protocol (Sözleşme - requires pick-up from office in 1 week), Declaration Form (Health insurance status).
+
+During Internship: SP Evaluation Form and Employer Survey (must be filled, signed, and stamped by the supervisor).
+
+Submission: Supervisor sends Evaluation Form to sp-belge@metu.edu.tr or via post in a closed/signed envelope.
+
+7. PAID INTERNSHIPS (PRIVATE SECTOR)
+Incentive: Companies can receive "İşsizlik Fonu Katkısı" (not for public institutions).
+
+Requirement: Fill "Paid SP Questionnaire" on OCW, upload signed "İşsizlik Fonu Katkısı Bilgi Formu" and bank receipt showing payment.
+
+8. EVALUATION AND DEADLINES
+Report Deadline: Announced via ODTUClass at the start of the semester; it is a strict deadline.
+
+AI/Plagiarism: Reports are checked for AI-generated content and plagiarism.
+
+Corrections: If returned, students have 2-3 weeks to submit corrections via ODTUClass.
+
+9. FAQ (FREQUENTLY ASKED QUESTIONS)
+Arranging an Org?: Either personal application or via limited department announcements.
+
+IE Problem for IE 400?: Must involve methodical analysis, specific components (Appendix A), and problem-specific facts.
+
+Same Org for Multiple Students?: Each must have a separate report. Questions part must be different. Project part can be same only for complex projects (max 2 students).
+
+Mistake in SGK Questionnaire?: If not yet sent to Rektörlük, fill a new one. If already sent, contact ie-staj@metu.edu.tr.
+
+10. SUMMER PRACTICE COMMITTEE CONTACTS
+Email: ie-staj@metu.edu.tr
+
+Members: Esra Karasakal (Rm 215), Cem İyigün (Rm 331), Çiya Aydoğan (Rm 214), Mehmet Sencer Zengin (Rm 318), Özgür Ünverdi (Rm 326), Buğra Öztürk (Rm 325), Ömer Turan Şahinaslan (Rm 136).
