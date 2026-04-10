@@ -1,80 +1,62 @@
-METU-IE SUMMER PRACTICE KNOWLEDGE BASE (DATA.TXT)
 1. PROJECT 1 (IE 304) ADMINISTRATIVE DETAILS
-Objective: Create an intelligent chatbot application as a virtual consultant for METU IE Summer Practices.
-
-Deadline: April 12, 2026 (Sunday), 11:59 pm.
-
-Deliverables: A. Project Documentation (PDF), B. AI Interaction Logs (Public URL), C. Live Chatbot (Public URL - Streamlit/Vercel/Cloud), D. Source Code.
-
-Evaluation Criteria: Technical Deployment, Contextual Integrity (grounded in official data), and Out-of-Scope Query handling.
+- Objective: Create an intelligent chatbot application as a virtual consultant for METU IE Summer Practices[cite: 3, 6, 41].
+- Deadline: April 12, 2026 (Sunday), 11:59 pm[cite: 4, 42].
+- Deliverables: A. Project Documentation (PDF), B. AI Interaction Logs (Public URL), C. Live Chatbot (Public URL), D. Source Code[cite: 15, 16, 25, 28, 32, 42].
+- Evaluation Criteria: Technical Deployment, Contextual Integrity (grounded in official data), and Out-of-Scope Query handling[cite: 35, 36, 37, 38, 43].
 
 2. GENERAL INTERNSHIP POLICIES
-Attendance: All summer internships must be conducted by physically attending the workplace.
-
-Minimum Duration: Both IE 300 and IE 400 require a minimum of 20 workdays in separate organizations.
-
-Erasmus Mobility: Minimum 3 months, maximum 12 months in Europe. A 3-month Erasmus internship counts as only one of IE 300 or IE 400.
-
-Public Institutions: Applications must be done through the centralized "Kamu Kurumları" system.
-
-Voluntary Internships: METU provides SGK for up to 1 month for students who have completed their 2nd year. Foreign students are NOT allowed to do voluntary internships in Turkey due to work permit requirements.
+- Attendance: All summer internships must be conducted by physically attending the workplace[cite: 44].
+- Minimum Duration: Both IE 300 and IE 400 require a minimum of 20 workdays in separate organizations[cite: 45].
+- Erasmus Mobility: Minimum 3 months, maximum 12 months in Europe[cite: 46]. A 3-month Erasmus internship counts as only one of IE 300 or IE 400[cite: 47].
+- Public Institutions: Applications for "Kamu Kurumları" must be done through the centralized system[cite: 47].
+- Voluntary Internships: METU provides SGK for up to 1 month for students who have completed their 2nd year[cite: 48].
+- Foreign Students: NOT allowed to do voluntary internships in Turkey due to work permit requirements[cite: 49].
 
 3. IE 300 SUMMER PRACTICE SPECIFICS
-Prerequisites: Must complete IE 102, IE 251, IE 265, IE 241, OHS 101 AND at least one of {IE 266, IE 252} with a grade of at least DD.
-
-Probation Rule: Students on probation in the Fall semester cannot take the IE 300 course even if the internship was successful.
-
-Report Focus: Understanding industry and professional life through guided observations.
-
-Report Sections: 1. Introductory Features, 2. Macro Aspects, 3. MIS, 4. Production System Overview, 5. PPC, 6. Quality Planning, 7. Professional Observation, 8. Decision Problem, 9. Conclusion.
+- Prerequisites: Must complete IE 102, IE 251, IE 265, IE 241, OHS 101 AND at least one of {IE 266, IE 252} with a grade of at least DD[cite: 50].
+- Probation Rule: Students on probation in the Fall semester cannot take the IE 300 course even if the internship was successful[cite: 51].
+- Report Sections: 1. Introductory Features, 2. Macro Aspects, 3. MIS, 4. Production System Overview, 5. PPC, 6. Quality Planning, 7. Professional Observation, 8. Decision Problem, 9. Conclusion[cite: 53].
 
 4. IE 400 SUMMER PRACTICE SPECIFICS
-Prerequisites: Must complete IE 300, IE 252, IE 323, IE 333 AND any two from {IE 304, IE 324, IE 372, IE 368} with a grade of at least DD.
-
-Project Based Option: Allowed for IE 400; must be at least 6 weeks (30 workdays) and requires a 2-page proposal approved by the committee before starting.
-
-Manufacturing vs Service: Separate manuals exist for Manufacturing and Service sectors. Service sector students must use analogies (e.g., budget allocation instead of production plan).
+- Prerequisites: Must complete IE 300, IE 252, IE 323, IE 333 AND any two from {IE 304, IE 324, IE 372, IE 368} with a grade of at least DD[cite: 54].
+- Project Based Option: Allowed for IE 400; must be at least 6 weeks (30 workdays) and requires a 2-page proposal approved by the committee before starting[cite: 55].
+- Manufacturing vs Service: Separate manuals exist for Manufacturing and Service sectors[cite: 56]. Service sector students must use analogies (e.g., budget allocation instead of production plan)[cite: 57].
 
 5. SGK INSURANCE PROCEDURES (OCW SYSTEM)
-Application Platform: METU OpenCourseWare (OCW) - "IE300/400 Summer Internship" course.
-
-When to Apply: Ideally 2-3 weeks before the start date. A safety margin of 1 whole week (Mon-Fri) is required.
-
-Too Early/Late: Do not apply 2 months early (Rektörlük won't process) or 5 days late (causes delays).
-
-Retrieving the Document: Access via e-devlet ("4A İşe Giriş Çıkış Bildirgesi") 2-3 workdays before starting.
-
-Emergency Applications: If no Mondays are left before the start, email the "SGK basvurusu" excel to ie-staj@metu.edu.tr.
+- Application Platform: METU OpenCourseWare (OCW) - "IE300/400 Summer Internship" course[cite: 58].
+- Timing: Ideally apply 2-3 weeks before the start date[cite: 59]. A safety margin of 1 whole week (Mon-Fri) is required[cite: 59].
+- The Monday Rule: Insurance applications are sent to Rektörlük every Monday morning for internships starting within the next two weeks[cite: 60].
+- Retrieving the Document: Access via e-devlet ("4A İşe Giriş Çıkış Bildirgesi") 2-3 workdays before starting[cite: 61].
+- Mistakes/Cancellations: If a mistake is made before the Monday deadline, fill a new questionnaire (the latest one counts)[cite: 74]. If already sent or the internship is cancelled, contact ie-staj@metu.edu.tr[cite: 74].
+- Emergency Applications: If no Mondays are left before the start, email the "SGK basvurusu" excel to ie-staj@metu.edu.tr[cite: 62].
 
 6. REQUIRED FORMS AND DOCUMENTATION
-Before Internship: SP Application Letter (signed), SP Protocol (Sözleşme - requires pick-up from office in 1 week), Declaration Form (Health insurance status).
-
-During Internship: SP Evaluation Form and Employer Survey (must be filled, signed, and stamped by the supervisor).
-
-Submission: Supervisor sends Evaluation Form to sp-belge@metu.edu.tr or via post in a closed/signed envelope.
+- SP Application Letter: Official letter explaining the internship aim and insurance; available on the SP website[cite: 63].
+- SP Protocol (Sözleşme): If requested, fill the form, leave it at the Undergraduate Secretary Office, and pick it up signed in one week[cite: 63].
+- Declaration Form: Health insurance status form must be uploaded to the OCW system[cite: 63].
+- Evaluation Forms: SP Evaluation Form and Employer Survey must be filled, signed, and stamped by the supervisor[cite: 64].
+- Submission: Supervisor sends evaluation forms to sp-belge@metu.edu.tr or via post in a closed/signed envelope[cite: 65].
 
 7. PAID INTERNSHIPS (PRIVATE SECTOR)
-Incentive: Companies can receive "İşsizlik Fonu Katkısı" (not for public institutions).
-
-Requirement: Fill "Paid SP Questionnaire" on OCW, upload signed "İşsizlik Fonu Katkısı Bilgi Formu" and bank receipt showing payment.
+- Requirement: Companies can receive "İşsizlik Fonu Katkısı" (not for public institutions)[cite: 66].
+- Procedure: Fill "Paid SP Questionnaire" on OCW, upload signed "İşsizlik Fonu Katkısı Bilgi Formu" and bank receipt showing payment[cite: 67].
 
 8. EVALUATION AND DEADLINES
-Report Deadline: Announced via ODTUClass at the start of the semester; it is a strict deadline.
-
-AI/Plagiarism: Reports are checked for AI-generated content and plagiarism.
-
-Corrections: If returned, students have 2-3 weeks to submit corrections via ODTUClass.
+- Report Deadline: Announced via ODTUClass; it is a strict deadline[cite: 68].
+- AI/Plagiarism: Reports are checked for AI-generated content and plagiarism[cite: 69].
+- Corrections: If returned, students have 2-3 weeks to submit corrections via ODTUClass[cite: 69].
 
 9. FAQ (FREQUENTLY ASKED QUESTIONS)
-Arranging an Org?: Either personal application or via limited department announcements.
-
-IE Problem for IE 400?: Must involve methodical analysis, specific components (Appendix A), and problem-specific facts.
-
-Same Org for Multiple Students?: Each must have a separate report. Questions part must be different. Project part can be same only for complex projects (max 2 students).
-
-Mistake in SGK Questionnaire?: If not yet sent to Rektörlük, fill a new one. If already sent, contact ie-staj@metu.edu.tr.
+- Finding an Org: Personal application, department announcements, or using social/family networks[cite: 70].
+- Banks for IE 400: Suitable if focusing on systems (informational, procedural, managerial) and purposeful decision-making[cite: 71].
+- Same Org for Multiple Students: Separate reports are mandatory. Questions and problem definitions must be different. Project parts can be the same only for complex projects (max 2 students)[cite: 72, 73].
+- IE Problem (IE 400): Must involve methodical analysis, specific components (Appendix A), and problem-specific facts[cite: 71].
 
 10. SUMMER PRACTICE COMMITTEE CONTACTS
-Email: ie-staj@metu.edu.tr
+- Email: ie-staj@metu.edu.tr[cite: 75].
+- Members: Esra Karasakal, Cem İyigün, Çiya Aydoğan, Mehmet Sencer Zengin, Özgür Ünverdi, Buğra Öztürk, Ömer Turan Şahinaslan[cite: 75].
 
-Members: Esra Karasakal (Rm 215), Cem İyigün (Rm 331), Çiya Aydoğan (Rm 214), Mehmet Sencer Zengin (Rm 318), Özgür Ünverdi (Rm 326), Buğra Öztürk (Rm 325), Ömer Turan Şahinaslan (Rm 136).
+11. CHRONOLOGICAL STEPS TO FOLLOW
+- Step 1 (Before): Examine website and manual. Find a company. Prepare letters/protocols if needed. Apply for SGK on OCW 2-3 weeks before starting[cite: 59, 63].
+- Step 2 (During): Attend with full concentration, take notes, and ensure evaluation forms are signed/stamped by the supervisor[cite: 64].
+- Step 3 (After): Register for IE 300/400. Prepare the PDF report and submit via ODTUClass by the strict deadline[cite: 68].
